@@ -7,6 +7,8 @@
 우리 연구실은 정다래 교수의 지도 아래 수치해석(Numerical Analysis)을 연구합니다.
 수학 모델을 컴퓨터로 정확하고 효율적으로 풀어내는 계산 방법을 개발하고 분석합니다.
 
+<div id="xmas-tree"></div>
+
 {% include section.html %}
 
 ## 둘러보기
