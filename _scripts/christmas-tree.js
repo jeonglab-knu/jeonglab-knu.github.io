@@ -277,14 +277,6 @@
     var scene = buildScene();
     var flakes = makeFlakes(40, scene.groundRow);
 
-    var still =
-      window.matchMedia &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (still) {
-      render(pre, scene, flakes, 0);
-      return;
-    }
-
     var visible = true;
     var running = false;
     var last = 0;
