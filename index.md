@@ -4,7 +4,7 @@
 # 과학계산연구실
 
 강원대학교 과학계산연구실(Scientific Computing Laboratory)에 오신 것을 환영합니다.
-우리 연구실은 정다래 교수의 지도 아래 수치해석(Numerical Analysis)을 연구합니다.
+우리 연구실은 정다래 교수님의 지도 아래 수치해석(Numerical Analysis)을 연구합니다.
 수학 모델을 컴퓨터로 정확하고 효율적으로 풀어내는 계산 방법을 개발하고 분석합니다.
 
 <div id="xmas-tree"></div>
