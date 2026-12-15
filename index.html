@@ -381,7 +381,7 @@
 
 
 
-<header class="background" style="--image: url('/images/background.jpg')" data-dark="true" data-big>
+<header class="background" style="--image: url('/images/background.jpg')" data-big>
   <a href="/" class="home">
     
       <span class="logo">
@@ -515,13 +515,45 @@
   
 
   <section class="background" data-size="page">
-    <h1 id="과학계산연구실">과학계산연구실</h1>
-
-<p>강원대학교 과학계산연구실(Scientific Computing Laboratory)에 오신 것을 환영합니다.
-우리 연구실은 정다래 교수님의 지도 아래 수치해석(Numerical Analysis)을 연구합니다.
-수학 모델을 컴퓨터로 정확하고 효율적으로 풀어내는 계산 방법을 개발하고 분석합니다.</p>
-
+    <!-- holiday animations: santa in the left margin, tree in the right margin -->
+<div id="xmas-santa"></div>
 <div id="xmas-tree"></div>
+
+<div class="lab-intro">
+  <div>
+    <h2 class="lab-lede">수학 모델을 컴퓨터로 정확하고 효율적으로 풀어내는 방법을 연구합니다</h2>
+    <p>
+      강원대학교 과학계산연구실(Scientific Computing Laboratory)에 오신 것을 환영합니다.
+      우리 연구실은 정다래 교수님의 지도 아래 수치해석(Numerical Analysis)을 연구하며,
+      새로운 계산 방법을 개발하고 그 정확도와 효율을 분석합니다.
+    </p>
+  </div>
+
+  
+  
+  <dl class="lab-facts">
+    <div>
+<dt>지도교수</dt>
+<dd>정다래 교수님</dd>
+</div>
+    <div>
+<dt>소속</dt>
+<dd>강원대학교</dd>
+</div>
+    <div>
+<dt>연구 분야</dt>
+<dd>수치해석</dd>
+</div>
+    <div>
+<dt>구성원</dt>
+<dd>박사과정 3명, 석사과정 2명</dd>
+</div>
+    <div>
+<dt>연락처</dt>
+<dd><a href="mailto:ahn96279606@kangwon.ac.kr">ahn96279606@kangwon.ac.kr</a></dd>
+</div>
+  </dl>
+</div>
   </section>
 
   
@@ -535,77 +567,56 @@
   <size></size>
 -->
 
-<h2 id="둘러보기">둘러보기</h2>
+<h2 class="lab-heading">둘러보기</h2>
+<p>연구실의 연구, 프로젝트, 구성원을 소개합니다.</p>
 
-<div class="feature">
-  <a href="/research" class="feature-image" aria-label="연구">
-    <img src="/images/photo.jpg" loading="lazy" alt="연구" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">연구</p>
-    
-    
-<p>수치해석을 중심으로 한 우리 연구실의 연구 주제와 논문을 소개합니다.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="/research" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
-      
-        <span>논문 보기</span>
-      
+<ul class="lab-index">
+  <li>
+    <a href="/research">
+      <img src="/images/art-research.svg" alt="" loading="lazy">
+      <span><strong>연구</strong>수치해석을 중심으로 한 연구 주제와 논문을 소개합니다.</span>
+      <i class="icon fa-solid fa-arrow-right" aria-hidden="true"></i>
     </a>
-  </div>
-
-
-  </div>
-</div>
-
-<div class="feature" data-flip="">
-  <a href="/projects" class="feature-image" aria-label="프로젝트">
-    <img src="/images/photo.jpg" loading="lazy" alt="프로젝트" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">프로젝트</p>
-    
-    
-<p>우리 연구실에서 진행하고 있는 연구 프로젝트를 소개합니다.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="/projects" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
-      
-        <span>프로젝트 보기</span>
-      
+  </li>
+  <li>
+    <a href="/projects">
+      <img src="/images/art-projects.svg" alt="" loading="lazy">
+      <span><strong>프로젝트</strong>연구실에서 진행하고 있는 연구 프로젝트를 소개합니다.</span>
+      <i class="icon fa-solid fa-arrow-right" aria-hidden="true"></i>
     </a>
-  </div>
-
-
-  </div>
-</div>
-
-<div class="feature">
-  <a href="/team" class="feature-image" aria-label="구성원">
-    <img src="/images/photo.jpg" loading="lazy" alt="구성원" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">구성원</p>
-    
-    
-<p>과학계산연구실을 함께 만들어 가는 사람들을 소개합니다.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="/team" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
-      
-        <span>구성원 보기</span>
-      
+  </li>
+  <li>
+    <a href="/team">
+      <img src="/images/art-team.svg" alt="" loading="lazy">
+      <span><strong>구성원</strong>과학계산연구실을 함께 만들어 가는 사람들을 소개합니다.</span>
+      <i class="icon fa-solid fa-arrow-right" aria-hidden="true"></i>
     </a>
+  </li>
+</ul>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<div class="lab-contact">
+  <div>
+    <h2>연구실에 문의하기</h2>
+    <p>연구실에 대해 궁금한 점이 있으면 이메일로 연락 주세요.</p>
   </div>
-
-
+  <div class="lab-contact-action">
+    <a class="lab-button" href="mailto:ahn96279606@kangwon.ac.kr">
+      <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+      이메일 보내기
+    </a>
+    <small>ahn96279606@kangwon.ac.kr</small>
   </div>
 </div>
   </section>
