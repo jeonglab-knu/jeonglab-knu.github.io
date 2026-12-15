@@ -4,6 +4,8 @@ subtitle: 강원대학교
 description: 강원대학교 과학계산연구실은 수치해석을 연구합니다.
 header: images/background.jpg
 footer: images/background.jpg
+# header colors follow the light/dark mode setting
+header-dark: auto
 proofer: false
 
 # site social media and other links
