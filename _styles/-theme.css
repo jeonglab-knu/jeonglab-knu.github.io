@@ -1,43 +1,56 @@
+@import url("https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap");
 [data-dark=false] {
-  --primary: #0795d9;
-  --secondary: #7dd3fc;
-  --text: #000000;
+  --primary: #1f7a8c;
+  --secondary: #d6ebee;
+  --text: #1b2a4a;
   --background: #ffffff;
-  --background-alt: #fafafa;
-  --light-gray: #e0e0e0;
-  --gray: #808080;
-  --dark-gray: #404040;
-  --overlay: #00000020;
+  --background-alt: #f5f7fa;
+  --light-gray: #dce3ec;
+  --gray: #7b8799;
+  --dark-gray: #47546b;
+  --overlay: #1b2a4a1f;
+  --ink: #1b2a4a;
+  --lake: #1f7a8c;
+  --pine: #2f6b4f;
+  --brass: #d9a441;
+  --on-lake: #ffffff;
 }
 
 [data-dark=true] {
-  --primary: #0795d9;
-  --secondary: #075985;
-  --text: #ffffff;
-  --background: #181818;
-  --background-alt: #1c1c1c;
-  --light-gray: #404040;
-  --gray: #808080;
-  --dark-gray: #b0b0b0;
-  --overlay: #ffffff10;
+  --primary: #62c2d1;
+  --secondary: #1d4c57;
+  --text: #e6ecf3;
+  --background: #0f182a;
+  --background-alt: #142038;
+  --light-gray: #27354e;
+  --gray: #8390a5;
+  --dark-gray: #b4bfcf;
+  --overlay: #00000059;
+  --ink: #0b1322;
+  --lake: #1d6f80;
+  --pine: #6fb08d;
+  --brass: #e2b35a;
+  --on-lake: #ffffff;
 }
 
 :root {
-  --title: "Barlow", sans-serif;
-  --heading: "Barlow", sans-serif;
-  --body: "Barlow", sans-serif;
+  --title: Noto Serif KR, Georgia, serif;
+  --heading: Noto Serif KR, Georgia, serif;
+  --body: Pretendard Variable, Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, Apple SD Gothic Neo, Malgun Gothic, sans-serif;
   --code: "Roboto Mono", monospace;
-  --large: 1.2rem;
+  --large: 1.15rem;
   --xl: 1.4rem;
-  --xxl: 1.6rem;
-  --thin: 200;
+  --xxl: 1.8rem;
+  --thin: 300;
   --regular: 400;
-  --semi-bold: 500;
-  --bold: 600;
-  --spacing: 2;
+  --semi-bold: 600;
+  --bold: 700;
+  --spacing: 1.85;
   --compact: 1.5;
-  --rounded: 3px;
-  --shadow: 0 0 10px 0 var(--overlay);
+  --rounded: 10px;
+  --shadow: 0 1px 2px #1b2a4a0f, 0 10px 28px -14px #1b2a4a40;
   --transition: 0.2s ease;
 }
 
